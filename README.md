@@ -1,260 +1,133 @@
-<div align='center'><h1> जय माता दी (JAI MATA DI) :pray:</h1></div>
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&color=1EF79A&background=FFFFFF00&multiline=true&width=435&lines=Keshav+Singh;SSE)](https://git.io/typing-svg)
-
 <div align="center">
-<a href="https://twitter.com/Keshavsingh4522" target="_blank" rel="nofollow"><img align="right" alt="Keshav's Twitter" width="22px" src="https://img.icons8.com/color/48/000000/twitter--v2.png" /></a><a href="https://www.linkedin.com/in/keshavsingh3197" target="_blank" rel="nofollow"><img align="right" alt="Keshav's Linkdein" width="22px" src="https://img.icons8.com/color/48/000000/linkedin-2--v2.png" /></a><a href="https://www.instagram.com/keshavsingh3197" target="_blank" rel="nofollow"><img align="right" alt="Keshav's Insta" width="22px" src="https://img.icons8.com/color/48/000000/instagram-new--v2.png" /></a>
+
+<sub><i>जय माता दी</i> 🙏</sub>
+
+# Hi, I'm Keshav Singh 👋
+
+### Senior Software Engineer · .NET, Cloud & Distributed Systems
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=800&color=37BCF6&center=true&vCenter=true&width=560&lines=Building+scalable+.NET+microservices;AWS+%26+Azure+cloud-native+backends;Angular+frontends+%2B+ASP.NET+Core+APIs;Shipping+the+keshavsingh.in+app+ecosystem)](https://keshavsingh.in)
+
+[![Website](https://img.shields.io/badge/keshavsingh.in-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://keshavsingh.in)
+[![Blog](https://img.shields.io/badge/Blog-FF5722?style=for-the-badge&logo=blogger&logoColor=white)](https://blog.keshavsingh.in)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/keshavsingh3197)
+[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://twitter.com/Keshavsingh4522)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/keshavsingh3197)
+[![Résumé](https://img.shields.io/badge/Résumé-PDF-2EA44F?style=for-the-badge&logo=readdotcv&logoColor=white)](./Assets/Keshav_Singh_Resume_2024.pdf)
+
 </div>
 
-<img src='./Assets/Monkey_Kid_Coding.gif' align='left'>
+---
 
-### Hi  👋  ![visitors](https://visitor-badge.glitch.me/badge?page_id=https://github.com/keshavsingh3197)
-- :school: I'm [Keshav Singh](https://keshavsingh3197.github.io/), have pursued B.Tech(CSE) from <a href="https://jecrcfoundation.com/">@JECRC  </a>
-- 🔭 I’m currently working on  **Backend Development**
-- :neutral_face: I have a **love/hate** relationship with **Programming**
-- 🌱 I’m currently Working with tech Microservice,**AWS,.Net Core**
-- 🤔 I’m looking for help with Data Structures and Algorithms 😭
-- 💬 Ask me about anything, I am happy to help
-- 😄 Pronouns: **Coder, Leader** and **Kind Hearted**
-- :bulb: Occasionally I do participate in **Hackathons**
-- 👨 Know more about me at [Sourcerer](https://sourcerer.io/keshavsingh3197) 
-- 🌐 Visit my [porfolio website](https://keshavsingh3197.github.io/) for complete background and contact.
-- :boom: awesome octoprofile : [Keshav Singh](https://octoprofile.now.sh/user?id=keshavsingh3197)
-<!-- - ⚡ Languages: **Python3 | SQL | HTML | CSS |** -->
+## 🧑‍💻 About Me
 
-<br />
+I'm a backend-focused engineer with **5+ years** of experience designing and shipping production systems on
+**.NET**, **AWS** and **Azure**. I enjoy clean architecture, well-tested services, and turning complex
+requirements into simple, reliable software.
 
-## Skills
-- **Languages**: C#, .Net Core, ASP.NET Core Web API, REST, gRPC, Microservices, OOPs, Unit Testing [NUnit], TDD, SOQL
-- **Frameworks**: Angular
-- **Databases**: MySQL, MongoDB, Salesforce, Postgres, Redis, OpenSearch
-- **Operating Systems**: Windows, Linux
-- **Tools**: Visual Studio, Jira, Bitbucket, Azure DevOps, Git, SonarQube
-- **AWS**: App Config, Parameter Store, KMS, SQS, SNS, SES, Event Bus, App Flow, API Gateway, Lambda, Cognito, Step Functions, DynamoDB, S3 bucket, SAM CLI
-- **Azure**: SignalR, Storage, Vault, SQL Server, VPN, App Service, Function, API Management
+- 💼 **Senior Software Engineer** at [R Systems](https://www.rsystems.com/), building .NET microservices on AWS & Azure
+- 🏗️ Building **[keshavsingh.in](https://keshavsingh.in)**, a family of apps on a shared SSO identity platform
+- 📦 Maintaining reusable **NuGet & npm packages** (auth, security, storage, localization, UI) shared across those apps
+- 🎓 B.Tech in Computer Science, [JECRC Foundation](https://jecrcfoundation.com/)
+- 🌱 Currently exploring **AI-assisted media pipelines**, procedural 3D rendering, and LLM integrations
+- 💬 Ask me about **.NET, microservices, cloud architecture, or SSO/identity**
 
-<br />
+---
 
-![](https://github-stats-alpha.vercel.app/api?username=keshavsingh3197&cc=22272e&tc=37BCF6&ic=fff&bc=0000)
+## 🚀 Featured Projects
 
-## Profiles
-<!-- start work experience section -->
-<details>
-<summary><b> My Work Experience :point_right: </b></summary>
-<table>
-  <thead>
-    <tr>
-      <th>Company</th>
-      <th>Position</th>
-      <th>Roles & responsibilities</th>
-      <th>Duration</th>
-    </tr>
-  </thead>
-  <tbody>
-     <tr>
-      <td><b><a href="https://www.rsystems.com/">R Systems</a> </b></td>
-      <td>Senior Software Engineer</td>
-      <td>.Net Core (AWS, Microservice(Azure)) Devloper</td>
-      <td>FEB 2024 - Present</td>
-    </tr>
-    <tr>
-      <td><b><a href="https://www.marlabs.com/">Marlabs</a> </b></td>
-      <td>Software Engineer</td>
-      <td>.Net Core (AWS, Microservice(Azure)) Devloper</td>
-      <td>JULY 2023 - OCTOBER 2023 </td>
-    </tr>
-     <tr>
-      <td><b><a href="https://www.unthinkable.co/">Unthinkable Solution LLP</a> </b></td>
-      <td>Associate - IT</td>
-      <td>.Net Core (AWS, Microservice(Azure)) Devloper</td>
-      <td>January 2023 - JULY 2023</td>
-    </tr>
-    <tr>
-      <td><b><a href="https://www.unthinkable.co/">Unthinkable Solution LLP</a> </b></td>
-      <td>Junior Associate - IT</td>
-      <td>.Net Core (AWS, Microservice(Azure)) Devloper</td>
-      <td>August 2021 - January 2023</td>
-    </tr>
-  	<tr>
-      <td><b><a href="https://www.unthinkable.co/">Unthinkable Solution LLP</a> </b></td>
-      <td>Intern</td>
-      <td>Learning and practising of ASP.NET,C#</td>
-      <td>January 2021 - August 2021</td>
-    </tr>
-    <tr>
-      <td><b><a href="https://www.chegg.com/">Chegg</a> </b></td>
-      <td>Expert</td>
-      <td>Solving questions.</td>
-      <td>October 2020 - January 2021</td>
-    </tr>
-    <tr>
-      <td><b>Procode team</b></td>
-      <td>College Activity</td>
-      <td>Setting Problems ranging from easy to medium and hard levels</td>
-      <td>March 2020 - April 2020</td>
-    </tr>
-     <tr>
-      <td><b><a href="https://www.atg.world/">ATG</a></b></td>
-       <td>Frontend Developer Intern</td>
-      <td>Working on frontend of website</td>
-      <td>July 2019 - August 2019</td>
-    </tr>
-  </tbody>
-</table>
-</details>
-<!-- end work experience section -->
+All apps below share one identity provider (OAuth2/JWT single sign-on across `*.keshavsingh.in`) and a common
+set of in-house packages: **Angular** frontends, **ASP.NET Core (.NET 10)** APIs, **MongoDB**, Docker deploys.
 
-<!-- start work project section -->
-<details>
-<summary><b> My Work Project :point_right:</b></summary>
-<table>
-  <thead>
-    <tr>
-      <th>Project Name</th>
-      <th>Skills used</th>
-      <th>Description</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td><a href='https://todo-codewithkeshav.herokuapp.com'>Todo-App</a></td>
-      <td>Python</td>
-      <td>this is my first flask project</td>
-    </tr>
-    <tr>
-      <td><a href='https://keshavsingh3197.github.io/Projects/Calculator/'>Calculator</a></td>
-      <td>Html,Css</td>
-      <td>It is a simple calculator which do +,-,\*,/  operation</td>
-    </tr>
-    <tr>
-      <td><a href="https://keshavsingh3197.github.io/Projects/CodeEditor/">CodeEditor</a></td>
-      <td>HTML,CSS,Javascript</td>
-      <td>write html cod here and the result will display there</td>
-    </tr>
-    <tr>
-      <td><a href='https://keshavsingh3197.github.io/Projects/Wordpad/'>Wordpad</a></td>
-      <td>Html,CSS,Javascript</td>
-      <td>its functionality look like as wordpad</td>
-    </tr>
-    <tr>
-      <td><a href='https://keshavsingh3197.github.io/Projects/address%20maker/'>Address Maker</a></td>
-      <td>Html,CSS,Javascript</td>
-      <td> It generates an address in design format by filling in the details</td>
-    </tr>
-    <tr>
-      <td><a href="https://keshavsingh3197.github.io/Projects/switcher-app/">Switcher app</a></td>
-      <td>HTML,CSS,jQuery</td>
-      <td>It changes  the text color by dragging and dropping color on text</td>
-    </tr>
-    <tr>
-      <td><a href='https://keshavsingh3197.github.io/music-player/'>Music Player</a></td>
-      <td>HTML,HTML5,CSS,CSS3,Javascript,jQuery</td>
-      <td>add songs and play music, it also uses to store data in  INDEXEDB Database by which we can play songs, if we do not clear the catch then the song will remain stored in a database.</td>
-    </tr>
-  </tbody>
-</table>
-</details>
-<!-- end work project section -->
+| Project | What it does | Stack |
+| --- | --- | --- |
+| 🎬 **[AnimStudio AI](https://github.com/keshavsingh3197/Keshav-AnimStudio-AI)** · [live](https://studio.keshavsingh.in/) | AI-powered video studio & multi-track timeline editor: Shorts, animated stories, 2D/3D movies, narrated slideshows | .NET 10 · Angular · FFmpeg · Gemini |
+| 🔐 **[Admin / Identity](https://github.com/keshavsingh3197/admin)** · [live](https://admin.keshavsingh.in/) | Central identity provider: single sign-on, roles, 2FA and the admin console for every app in the family | ASP.NET Core · Angular · MongoDB |
+| 🌐 **[Keshav Hub](https://github.com/keshavsingh3197/keshav-hub)** · [live](https://keshavsingh.in/) | Main-domain hub with interactive tools, an app directory, creator showcases and long-form guides | Angular SSR/SSG |
+| 🕉️ **[Hindu Panchang](https://github.com/keshavsingh3197/keshav-hindu-panchang)** · [live](https://panchang.keshavsingh.in/) | Daily Vedic Panchang engine: tithi, nakshatra, muhurat and sunrise-anchored calculations | .NET 10 · Angular |
+| 📊 **[SocialPulse](https://github.com/keshavsingh3197/keshav-social-analytics)** · [live](https://social.keshavsingh.in/) | Creator analytics across YouTube, Instagram & Facebook, with RPM and earnings estimation | .NET 10 · Angular |
+| 🏆 **[Pratiyogita](https://github.com/keshavsingh3197/pratiyogita)** · [live](https://pratiyogita.keshavsingh.in/) | School olympiads & sports tournaments: registration, scheduling, results and toppers | .NET 10 · Angular · MongoDB |
+| 📝 **[Content Blog](https://github.com/keshavsingh3197/content-blog)** · [live](https://blog.keshavsingh.in/) | Markdown-driven tech blog on .NET & cloud microservices, with an admin console for content and media | Angular · .NET 10 |
+| 🏠 **[Ghar Ledger](https://github.com/keshavsingh3197/ghar-ledger)** | Household vendor tracking with monthly totals, built as a thin SSO resource server | .NET 10 · Angular |
 
-<!-- start statics fun section -->
-<details>
-<summary><b> Some Statistics Fun </b></summary>
+---
+
+## 🛠️ Tech Stack
+
 <div align="center">
-<img src='https://github-readme-stats.vercel.app/api?username=keshavsingh3197&show_icons=true&theme=tokyonight&count_private=true&line_height=40'  align="left" />
-<img src='https://github-readme-stats.vercel.app/api/top-langs/?username=keshavsingh3197&theme=tokyonight&hide_langs_below=4' />
 
-[![trophy](https://github-profile-trophy.vercel.app/?username=keshavsingh3197&theme=onedark&row=1&column=7)](https://github.com/ryo-ma/github-profile-trophy)
-
-![](https://github-readme-streak-stats.herokuapp.com/?user=keshavsingh3197&theme=dark)
-
-<img src="https://activity-graph.herokuapp.com/graph?username=keshavsingh3197&theme=react-dark&bg_color=20232a&hide_border=true" width="100%">
-
-![](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=keshavsingh3197&theme=dracula)
-![](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=keshavsingh3197&theme=dracula)
-![](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=keshavsingh3197&theme=dracula)
+[![Tech stack](https://skillicons.dev/icons?i=cs,dotnet,angular,ts,js,python,aws,azure,docker,mongodb,postgres,mysql,redis,git,github,githubactions,linux,visualstudio,vscode&perline=10)](https://skillicons.dev)
 
 </div>
-</details>
-<!-- end statics fun section -->
 
-<details> 
- <summary>🤖 <b>My programming stats</b>: </summary>
+| Area | Technologies |
+| --- | --- |
+| **Backend** | C#, .NET / ASP.NET Core Web API, REST, gRPC, SignalR, Microservices, Event-driven design |
+| **Frontend** | Angular, TypeScript, RxJS, Signals |
+| **Cloud: AWS** | Lambda, API Gateway, Step Functions, SQS, SNS, SES, EventBridge, AppFlow, DynamoDB, S3, Cognito, KMS, AppConfig, Parameter Store, SAM |
+| **Cloud: Azure** | App Service, Functions, API Management, SignalR Service, Storage, Key Vault, SQL Server, VPN |
+| **Data** | MongoDB, PostgreSQL, MySQL, SQL Server, Redis, OpenSearch, DynamoDB, Salesforce (SOQL) |
+| **Quality & DevOps** | xUnit / NUnit, TDD, SonarQube, Docker, GitHub Actions, Azure DevOps, Jira, Bitbucket |
+
+---
+
+## 💼 Experience
+
+| Company | Role | Period |
+| --- | --- | --- |
+| **[R Systems](https://www.rsystems.com/)** | Senior Software Engineer: .NET microservices on AWS & Azure | Feb 2024 – Present |
+| **[Marlabs](https://www.marlabs.com/)** | Software Engineer: .NET Core, AWS & Azure microservices | Jul 2023 – Oct 2023 |
+| **[Unthinkable Solutions](https://www.unthinkable.co/)** | Intern → Junior Associate IT → Associate IT: .NET Core, AWS & Azure microservices | Jan 2021 – Jul 2023 |
+
+<details>
+<summary><b>Earlier experience</b></summary>
+<br>
+
+| Organisation | Role | Period |
+| --- | --- | --- |
+| **[Chegg](https://www.chegg.com/)** | Subject Matter Expert, solving computer-science questions | Oct 2020 – Jan 2021 |
+| **ProCode Team (college)** | Problem setter for easy-to-hard competitive-programming problems | Mar 2020 – Apr 2020 |
+| **[ATG](https://www.atg.world/)** | Frontend Developer Intern | Jul 2019 – Aug 2019 |
+
+</details>
+
+---
+
+## 🌍 Open Source & Community
+
+- 🎃 **[hacktoberfest](https://github.com/keshavsingh3197/hacktoberfest)** and **[HacktoberFest-2021](https://github.com/keshavsingh3197/HacktoberFest-2021)**: beginner-friendly repos with 1,000+ stars combined, helping new contributors land their first pull requests
+- 🐍 **[Python](https://github.com/keshavsingh3197/Python)** · **[C](https://github.com/keshavsingh3197/c)**: learning material and competitive-programming solutions
+- 📚 **[ASP.NET Core & Web API](https://github.com/keshavsingh3197/ASP.Net-Core-And-Web-API)** · **[.NET interview questions](https://github.com/keshavsingh3197/Intervew.Questions.DotNet)**: hands-on .NET references
+- 💡 Occasional hackathon participant
+
+---
+
+## 📈 GitHub Stats
+
+<div align="center">
+
+<img height="165" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=keshavsingh3197&show_icons=true&count_private=true&hide_border=true&theme=tokyonight" />
+<img height="165" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=keshavsingh3197&layout=compact&hide_border=true&theme=tokyonight&langs_count=8" />
+
+<img alt="GitHub streak" src="https://streak-stats.demolab.com/?user=keshavsingh3197&theme=tokyonight&hide_border=true" />
+
+</div>
+
+<details>
+<summary><b>⏱️ Coding activity</b></summary>
 <br>
 
 <!--START_SECTION:waka-->
-**I'm an Early 🐤** 
-
-```text
-🌞 Morning    118 commits    ████░░░░░░░░░░░░░░░░░░░░░   18.32% 
-🌆 Daytime    214 commits    ████████░░░░░░░░░░░░░░░░░   33.23% 
-🌃 Evening    234 commits    █████████░░░░░░░░░░░░░░░░   36.34% 
-🌙 Night      78 commits     ███░░░░░░░░░░░░░░░░░░░░░░   12.11%
-
-```
-📅 **I'm Most Productive on Sunday** 
-
-```text
-Monday       65 commits     ██░░░░░░░░░░░░░░░░░░░░░░░   10.09% 
-Tuesday      94 commits     ███░░░░░░░░░░░░░░░░░░░░░░   14.6% 
-Wednesday    75 commits     ███░░░░░░░░░░░░░░░░░░░░░░   11.65% 
-Thursday     101 commits    ████░░░░░░░░░░░░░░░░░░░░░   15.68% 
-Friday       82 commits     ███░░░░░░░░░░░░░░░░░░░░░░   12.73% 
-Saturday     107 commits    ████░░░░░░░░░░░░░░░░░░░░░   16.61% 
-Sunday       120 commits    ████░░░░░░░░░░░░░░░░░░░░░   18.63%
-
-```
-
-
-📊 **This Week I Spent My Time On** 
-
-```text
-💬 Programming Languages: 
-Markdown                 34 mins             ████████████████████████░   97.77% 
-YAML                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   2.23%
-
-```
-
-**I Mostly Code in Jupyter Notebook** 
-
-```text
-Jupyter Notebook         10 repos            █████████████████░░░░░░░░   71.43% 
-C++                      2 repos             ███░░░░░░░░░░░░░░░░░░░░░░   14.29% 
-HTML                     1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   7.14% 
-JavaScript               1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   7.14%
-
-```
-
-
-
 <!--END_SECTION:waka-->
 
 </details>
 
+---
 
-<!-- start dynamic Spotify songs API -->
-### I really like music :headphones:
+<div align="center">
 
-<!-- Nothing weird to see here -->
-<p align="center">currently jamming to</p>
-<p align="center">
-  <a href="https://spotify-now-playing-song.vercel.app/api/now-playing?open">
-    <!-- Music bars move to the beat and are colored based on the track's happiness, danceability, and energy! -->
-    <img src="https://spotify-now-playing-song.vercel.app/api/now-playing">
-  </a>
-</p>
+**Thanks for visiting!** If something here is useful to you, a ⭐ is always appreciated.
 
-<p align="center">
-  <!-- He came up with the idea of HOW to show React components as an image on a README.md and the now-playing component! -->
-  <i>inspired by <a href="https://github.com/natemoo-re">natemoo-re</a> for song api</i>
-</p>
-<!-- end dynamic Spotify songs API -->
+<sub>Open to conversations about backend architecture, cloud, and interesting engineering problems. Reach me on <a href="https://www.linkedin.com/in/keshavsingh3197">LinkedIn</a>.</sub>
 
-<!-- start footer section -->
-
-****
-
-<!--
-[![Profile views](http://hits.dwyl.com/keshavsingh3197/keshavsingh3197.svg)](http://hits.dwyl.com/keshavsingh3197/keshavsingh3197) 
--->
-
-[![test_workflow](https://github.com/keshavsingh3197/keshavsingh3197/actions/workflows/blank.yml/badge.svg)](https://github.com/keshavsingh3197/keshavsingh3197/actions/workflows/blank.yml)
+</div>
